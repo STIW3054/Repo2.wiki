@@ -2,7 +2,7 @@
 
 This project is about exploring GitHub API using Java Programming Language with the concept of Realtime Systems.
 
-Download Question: http://bit.ly/2zk5JKr
+Instructions: http://bit.ly/2zk5JKr
 
 ## Group Members
 
