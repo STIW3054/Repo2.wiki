@@ -27,7 +27,12 @@ try (BufferedReader br = new BufferedReader(new FileReader(b))) {
       System.out.println(line);
       String[] items = line.split(" ");
       int dotIndex = items[1].lastIndexOf(';');
-      System.out.println(items[1].substring(0,dotIndex));
+      String packagename = items[1].substring(0,dotIndex);
+      String packageDir = packagename.replace(".", File.separator);
+      System.out.println(packageDir);
+                    
+      String buangdir = a.replace(packageDir + File.separator, "");
+      System.out.println( buangdir);
       System.exit(0);
     }
   }
