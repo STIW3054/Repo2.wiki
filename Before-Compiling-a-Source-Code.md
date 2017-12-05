@@ -40,3 +40,9 @@ try (BufferedReader br = new BufferedReader(new FileReader(b))) {
   e.printStackTrace();
 }
 ```
+
+**Compiling a maven-based source code?**
+
+Please refer to: https://github.com/STIW3054/Repo2/wiki/Before-Running-a-Bytecode
+
+Not considering maven-based source code will lead to compile error because unavailability of certain packages.
