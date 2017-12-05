@@ -9,3 +9,7 @@ In order to execute maven command through Windows Command Prompt, we need to ins
 ```
 mvn --version
 ```
+
+Please refer to link below for more information:
+
+http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Maven_SE/Maven.html
