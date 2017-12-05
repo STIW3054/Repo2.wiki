@@ -10,6 +10,5 @@ In order to execute maven command through Windows Command Prompt, we need to ins
 mvn --version
 ```
 
-Please refer to link below for more information:
-
-http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Maven_SE/Maven.html
+Don't forget to set JAVA_HOME environment variable path to JDK root too!
+Refer: https://stackoverflow.com/questions/19655184/no-compiler-is-provided-in-this-environment-perhaps-you-are-running-on-a-jre-ra
