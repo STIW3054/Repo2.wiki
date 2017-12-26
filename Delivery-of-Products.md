@@ -24,6 +24,8 @@ Refer to the [repository code](https://github.com/STIW3054/Repo2/tree/master/src
 10. After finish, open the folder to check for the PDF and EXCEL files.
 11. End
 
+_Prepared by Amin_
+
 # List of all references
 
 Will be added soon
